@@ -241,7 +241,6 @@ exclude:
   - vendor
   - _posts/
   - _projects/
-  - _news/
   - _bibliography/
   - _books/
   - _data/citations.yml
