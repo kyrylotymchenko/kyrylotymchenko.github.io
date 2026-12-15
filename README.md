@@ -1,6 +1,6 @@
 # Kyrylo Tymchenko | Research website
 
-Source for my academic website. I’m a PhD student at Université Côte d’Azur and Inria Sophia Antipolis. 
+Source for my academic website. I’m a PhD student at Université Côte d’Azur and Inria Sophia Antipolis.
 
 ## Credits
 
